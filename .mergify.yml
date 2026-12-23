@@ -1,2 +1,9 @@
 conflict_resolvers:
   - auto: true
+priority_rules:
+  - name: kjh
+    priority: high
+    conditions:
+      - and:
+          - base = main
+    allow_checks_interruption: false
