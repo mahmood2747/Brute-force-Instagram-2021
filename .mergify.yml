@@ -1,2 +1,6 @@
 conflict_resolvers:
   - auto: true
+commands_restrictions:
+  queue:
+    conditions:
+      - sender = @org/team
